@@ -1,6 +1,6 @@
 -- Plays music according to which app you are using
 -- TODO: add project per project music support
-
+-- TODO: add a config flag for play music automatically
 -- Contusic = Contextual Music
 HPR.authorName = "Plexescor"
 HPR.extensionName = "Contusic"
