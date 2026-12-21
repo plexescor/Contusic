@@ -60,6 +60,17 @@ end
 
 function init()
 	HPR.log(HPR.extensionName, "Initialised")
+	local bufferTime = HPR.readCsv("contusic.csv", "music-stop-timeout")
+	if bufferTime ~= nil and bufferTime ~= "" then
+		local num = tonumber(bufferTime)
+		if num ~= nil then
+			BUFFER_TIME = math.floor(num)
+		else
+			HPR.log(HPR.extensionName, "Invalid music-stop-timeout value in contusic.csv, ignoring: " .. tostring(bufferTime))
+		end
+	else
+		HPR.writeCsv("contusic.csv", "music-stop-timeout", 30000)
+	end
 	return 1000
 end
 
