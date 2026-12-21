@@ -8,6 +8,7 @@ Hardcodes a coding playlist and plays it through `mpv` (via `yt-dlp`) whenever y
 
 - `mpv` installed and on PATH
 - `yt-dlp` installed and on PATH (mpv shells out to it for YouTube resolution)
+- Unmodified `aliases.csv`
 
 ## How it works
 
